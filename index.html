@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriConnect - Farmers Empowerment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>AgriConnect</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#roles">Roles</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div>
+      <h2>Empowering Farmers with Technology
+        with 'Agri-Connect' App
+      </h2>
+      <p>Helping farmers turn their crops into value-added products and connect with global buyers.</p>
+      <button onclick="scrollToSection('roles')">Explore Roles</button>
+    </div>
+  </section>
+
+  <!-- Roles Section -->
+  <section id="roles">
+    <h2>Key Roles in the Platform</h2>
+    <div class="cards">
+      <div class="card" onclick="loginAs('Admin')">
+        <h3>Admin</h3>
+        <p>Manage user accounts, oversee transactions, and maintain the platform.</p>
+      </div>
+      <div class="card" onclick="loginAs('Farmer')">
+        <h3>Farmer</h3>
+        <p>List products, manage inventory, and interact with buyers directly.</p>
+      </div>
+      <div class="card" onclick="loginAs('Buyer')">
+        <h3>Buyer</h3>
+        <p>Browse agricultural products, place orders, and provide valuable feedback.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About the Project</h2>
+    <p>
+      'Agri-Connect' App aims to support farmers in producing value-added agricultural products, 
+      such as processed foods and handmade goods. Through this platform, farmers can connect 
+      with buyers worldwide, fostering rural entrepreneurship and sustainable development.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Agri-Connect | All Rights Reserved</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
